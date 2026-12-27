@@ -1,0 +1,62 @@
+[
+  {
+    "id": "n8n-cloud-pro",
+    "rank": 1,
+    "badge": "BREAKING PRICE DROP",
+    "badgeType": "urgent",
+    "category": "Agents & Automation",
+    "headline": "n8n Cloud Cuts Annual Workflow Hosting by 30% + Free AI Agent Templates",
+    "summary": "Self-hosted and cloud automation builders can lock in discounted execution tiers before Q1 pricing adjustments take effect.",
+    "valueHighlight": "Save $96/yr + 5,000 Bonus Executions",
+    "expiresInHours": 18,
+    "claimedToday": 142,
+    "ctaText": "Claim 30% Discount",
+    "affiliateUrl": "https://example.com",
+    "epcScore": 4.85
+  },
+  {
+    "id": "make-ai-credits",
+    "rank": 2,
+    "badge": "LIMITED CREDITS",
+    "badgeType": "hot",
+    "category": "Agents & Automation",
+    "headline": "Make.com Releases 10,000 Free Operations for New AI Agent Pipelines",
+    "summary": "Connect OpenAI, Anthropic, and webhook triggers with zero upfront spend using their newly expanded builder trial.",
+    "valueHighlight": "10,000 Free Ops ($29 Value)",
+    "expiresInHours": 42,
+    "claimedToday": 98,
+    "ctaText": "Activate Free Credits",
+    "affiliateUrl": "https://example.com",
+    "epcScore": 3.90
+  },
+  {
+    "id": "digitalocean-gpu",
+    "rank": 3,
+    "badge": "STARTUP GRANT",
+    "badgeType": "verified",
+    "category": "Cloud & Dev Infra",
+    "headline": "DigitalOcean Opens $200 Free Infrastructure Credit Window for AI Apps",
+    "summary": "Deploy vector databases, Python agents, and Docker containers for 60 days without touching your own capital.",
+    "valueHighlight": "$200 Free Cloud Credit",
+    "expiresInHours": 72,
+    "claimedToday": 215,
+    "ctaText": "Unlock $200 Credit",
+    "affiliateUrl": "https://example.com",
+    "epcScore": 3.40
+  },
+  {
+    "id": "elevenlabs-creator",
+    "rank": 4,
+    "badge": "80% OFF FIRST MONTH",
+    "badgeType": "urgent",
+    "category": "AI Voice & Video",
+    "headline": "ElevenLabs Slashes Creator Voice-Cloning Plan to $4.40 for First 30 Days",
+    "summary": "Build ultra-low-latency voice agents and automated video narrations at an 80% entry discount.",
+    "valueHighlight": "80% Off ($17.60 Instant Savings)",
+    "expiresInHours": 11,
+    "claimedToday": 176,
+    "ctaText": "Get 80% Off Now",
+    "affiliateUrl": "https://example.com",
+    "epcScore": 2.95
+  }
+]
