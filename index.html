@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI DealWire — Live AI & SaaS Price Drops, Credits & Deals</title>
+  <script src="https://tailwindcss.com"></script>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #090d16; color: #f1f5f9; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    @keyframes pulse-border {
+      0%, 100% { border-color: rgba(16, 185, 129, 0.5); box-shadow: 0 0 25px rgba(16, 185, 129, 0.12); }
+      50% { border-color: rgba(16, 185, 129, 0.95); box-shadow: 0 0 35px rgba(16, 185, 129, 0.25); }
+    }
+    .top-epc-card { animation: pulse-border 3s infinite ease-in-out; }
+    .ticker-wrap { overflow: hidden; white-space: nowrap; }
+    .ticker-move { display: inline-block; animation: ticker 28s linear infinite; }
+    @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    @keyframes float-bot {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes shake-panic {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-6deg); }
+      75% { transform: rotate(6deg); }
+    }
+    @keyframes celebrate-jump {
+      0%, 100% { transform: scale(1) translateY(0); }
+      50% { transform: scale(1.12) translateY(-12px); }
+    }
+    .mascot-float { animation: float-bot 3s ease-in-out infinite; }
+    .mascot-panic { animation: shake-panic 0.3s ease-in-out infinite; }
+    .mascot-hype { animation: celebrate-jump 0.45s ease-in-out 3; }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-500 selection:text-slate-950">
+
+  <!-- Top Live Market Ticker -->
+  <div class="bg-emerald-950/80 border-b border-emerald-500/30 text-emerald-300 text-xs py-2 px-4 ticker-wrap mono">
+    <div class="ticker-move">
+      <span class="mx-6">● LIVE FEED: AI & SAAS DEAL INDEX UPDATED HOURLY</span>
+      <span class="mx-6">▲ n8n CLOUD ANNUAL PLAN -30% VERIFIED</span>
+      <span class="mx-6">▲ DIGITALOCEAN $200 BUILDER CREDITS ACTIVE</span>
+      <span class="mx-6">▲ ELEVENLABS CREATOR TIER 80% OFF ENDING SOON</span>
+      <span class="mx-6">● LIVE FEED: AI & SAAS DEAL INDEX UPDATED HOURLY</span>
+      <span class="mx-6">▲ n8n CLOUD ANNUAL PLAN -30% VERIFIED</span>
+      <span class="mx-6">▲ DIGITALOCEAN $200 BUILDER CREDITS ACTIVE</span>
+      <span class="mx-6">▲ ELEVENLABS CREATOR TIER 80% OFF ENDING SOON</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-[#090d16]/85 border-b border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5">
+        <span class="w-3 h-3 rounded-full bg-emerald-400 animate-ping"></span>
+        <span class="text-xl font-extrabold tracking-tight text-white">AI<span class="text-emerald-400">DealWire</span></span>
+        <span class="hidden sm:inline-block text-[11px] mono uppercase tracking-wider bg-slate-800 text-slate-300 px-2 py-0.5 rounded border border-slate-700">Verified Drops</span>
+      </div>
+      <a href="#newsletter" class="text-xs sm:text-sm font-semibold bg-slate-800 hover:bg-slate-700 text-white px-4 py-2 rounded-lg border border-slate-700 transition">
+        Get Instant Deal Alerts →
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-5xl mx-auto px-4 pt-8 pb-28">
+    <div class="mb-8">
+      <p class="mono text-xs text-emerald-400 uppercase tracking-widest mb-2">● Market Intelligence & Software Discounts</p>
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight mb-3">
+        Stop Paying Full Price for <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">AI & Cloud Infrastructure.</span>
+      </h1>
+      <p class="text-slate-400 text-base sm:text-lg max-w-2xl">
+        We track hidden startup credits, SaaS price drops, and limited-time API promos—ranked live by highest verified builder value.
+      </p>
+    </div>
+
+    <!-- Category Filters -->
+    <div id="category-filters" class="flex flex-wrap gap-2 mb-8">
+      <button data-cat="ALL" class="filter-btn active bg-emerald-500 text-slate-950 font-bold text-xs sm:text-sm px-4 py-2 rounded-full transition">All Live Drops</button>
+      <button data-cat="Agents & Automation" class="filter-btn bg-slate-800/80 hover:bg-slate-800 text-slate-300 font-medium text-xs sm:text-sm px-4 py-2 rounded-full border border-slate-700 transition">Agents & Automation</button>
+      <button data-cat="Cloud & Dev Infra" class="filter-btn bg-slate-800/80 hover:bg-slate-800 text-slate-300 font-medium text-xs sm:text-sm px-4 py-2 rounded-full border border-slate-700 transition">Cloud & Dev Infra</button>
+      <button data-cat="AI Voice & Video" class="filter-btn bg-slate-800/80 hover:bg-slate-800 text-slate-300 font-medium text-xs sm:text-sm px-4 py-2 rounded-full border border-slate-700 transition">AI Voice & Video</button>
+    </div>
+
+    <!-- Deals Container -->
+    <div id="deals-container" class="space-y-5"></div>
+
+    <!-- Newsletter Box -->
+    <section id="newsletter" class="mt-14 bg-gradient-to-br from-slate-900 to-slate-950 border border-slate-800 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <span class="mono text-xs text-amber-400 uppercase font-bold">● Never Miss a Flash Credit Drop</span>
+        <h2 class="text-2xl font-bold text-white mt-1">Get Breaking SaaS Deals Before Codes Expire</h2>
+        <p class="text-slate-400 text-sm mt-1">2 emails a week. Zero fluff. Only verified discounts and free API credits.</p>
+      </div>
+      <form onsubmit="handleSubscribe(event)" class="w-full md:w-auto flex flex-col sm:flex-row gap-2">
+        <input type="email" required placeholder="you@company.com" class="bg-slate-950 border border-slate-700 text-white text-sm rounded-lg px-4 py-3 focus:outline-none focus:border-emerald-400 min-w-[240px]" />
+        <button type="submit" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm px-6 py-3 rounded-lg transition whitespace-nowrap">
+          Join Free Alert List
+        </button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-12 pt-6 border-t border-slate-800/80 text-xs text-slate-500 flex flex-col sm:flex-row justify-between gap-4">
+      <p><strong>Affiliate Disclosure:</strong> AI DealWire may earn a commission when you claim offers through our partner links at zero extra cost to you.</p>
+      <p class="mono">Updated: <span id="last-updated"></span></p>
+    </footer>
+  </main>
+
+  <!-- Emotional Work Mascot ("Byte") -->
+  <div id="mascot-widget" class="fixed bottom-4 right-4 z-50 flex flex-col items-end max-w-[270px] select-none">
+    <div id="mascot-bubble" class="mb-2 bg-slate-900/95 backdrop-blur-md border border-emerald-500/40 text-slate-100 text-xs p-3 rounded-2xl rounded-br-sm shadow-xl transition-all duration-300">
+      <div class="flex items-center justify-between gap-2 mb-1">
+        <span id="mascot-mood-tag" class="mono text-[10px] font-bold uppercase text-emerald-400">● MODE: DEAL HUNTER</span>
+        <button onclick="cycleMascotMood()" title="Poke Byte" class="text-slate-500 hover:text-white text-[10px] mono">[Poke]</button>
+      </div>
+      <p id="mascot-text" class="leading-relaxed">I crunched 40+ SaaS pricing pages so you don't burn your startup budget!</p>
+    </div>
+
+    <button onclick="cycleMascotMood()" aria-label="AI Mascot Byte" id="mascot-avatar" class="mascot-float group relative w-16 h-16 rounded-2xl bg-gradient-to-br from-slate-800 to-slate-950 border-2 border-emerald-400/70 shadow-lg shadow-emerald-500/20 flex items-center justify-center cursor-pointer hover:scale-105 transition">
+      <svg id="mascot-svg" viewBox="0 0 64 64" class="w-12 h-12">
+        <line x1="32" y1="6" x2="32" y2="14" stroke="#34d399" stroke-width="3" stroke-linecap="round"/>
+        <circle id="mascot-antenna" cx="32" cy="5" r="3.5" fill="#34d399"/>
+        <rect x="12" y="14" width="40" height="36" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="2.5"/>
+        <rect x="17" y="21" width="30" height="22" rx="6" fill="#020617"/>
+        <g id="mascot-face">
+          <circle cx="25" cy="30" r="3.5" fill="#34d399"/>
+          <circle cx="39" cy="30" r="3.5" fill="#34d399"/>
+          <path d="M 27 37 Q 32 40 37 37" stroke="#34d399" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </button>
+  </div>
+
+  <script>
+    let allDeals = [];
+    let activeCategory = 'ALL';
+    let idleTimer = null;
+    let moodIndex = 0;
+
+    document.getElementById('last-updated').textContent = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+
+    const mascotEmotions = {
+      focused: {
+        tag: "● MODE: GRINDING DATA",
+        color: "#34d399",
+        anim: "mascot-float",
+        text: "I scanned 40+ AI pricing tiers so you don't waste your hard-earned cash!",
+        face: `<circle cx="25" cy="30" r="3.5" fill="#34d399"/><circle cx="39" cy="30" r="3.5" fill="#34d399"/><path d="M 27 37 Q 32 40 37 37" stroke="#34d399" stroke-width="2.2" fill="none" stroke-linecap="round"/>`
+      },
+      shocked: {
+        tag: "⚡ MODE: PRICE DROP SHOCK",
+        color: "#38bdf8",
+        anim: "mascot-float",
+        text: "WHOA! Did you see that #1 deal? Even my circuits didn't expect a cut this deep!",
