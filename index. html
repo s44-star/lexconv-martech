@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI DealWire — Live AI & SaaS Price Drops, Credits & Deals</title>
+  <script src="https://tailwindcss.com"></script>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #090d16; color: #f1f5f9; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    @keyframes pulse-border {
+      0%, 100% { border-color: rgba(16, 185, 129, 0.5); box-shadow: 0 0 25px rgba(16, 185, 129, 0.12); }
+      50% { border-color: rgba(16, 185, 129, 0.95); box-shadow: 0 0 35px rgba(16, 185, 129, 0.25); }
+    }
+    .top-epc-card { animation: pulse-border 3s infinite ease-in-out; }
+    .ticker-wrap { overflow: hidden; white-space: nowrap; }
+    .ticker-move { display: inline-block; animation: ticker 28s linear infinite; }
+    @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-500 selection:text-slate-950">
+
+  <!-- Top Live Market Ticker (Attention Anchor) -->
+  <div class="bg-emerald-950/80 border-b border-emerald-500/30 text-emerald-300 text-xs py-2 px-4 ticker-wrap mono">
+    <div class="ticker-move">
+      <span class="mx-6">● LIVE FEED: AI & SAAS DEAL INDEX UPDATED HOURLY</span>
+      <span class="mx-6">▲ n8n CLOUD ANNUAL PLAN -30% VERIFIED</span>
+      <span class="mx-6">▲ DIGITALOCEAN $200 BUILDER CREDITS ACTIVE</span>
+      <span class="mx-6">▲ ELEVENLABS CREATOR TIER 80% OFF ENDING SOON</span>
+      <span class="mx-6">● LIVE FEED: AI & SAAS DEAL INDEX UPDATED HOURLY</span>
+      <span class="mx-6">▲ n8n CLOUD ANNUAL PLAN -30% VERIFIED</span>
+      <span class="mx-6">▲ DIGITALOCEAN $200 BUILDER CREDITS ACTIVE</span>
+      <span class="mx-6">▲ ELEVENLABS CREATOR TIER 80% OFF ENDING SOON</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-[#090d16]/85 border-b border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5">
+        <span class="w-3 h-3 rounded-full bg-emerald-400 animate-ping"></span>
+        <span class="text-xl font-extrabold tracking-tight text-white">AI<span class="text-emerald-400">DealWire</span></span>
+        <span class="hidden sm:inline-block text-[11px] mono uppercase tracking-wider bg-slate-800 text-slate-300 px-2 py-0.5 rounded border border-slate-700">Verified Drops</span>
+      </div>
+      <a href="#newsletter" class="text-xs sm:text-sm font-semibold bg-slate-800 hover:bg-slate-700 text-white px-4 py-2 rounded-lg border border-slate-700 transition">
+        Get Instant Deal Alerts →
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section (F-Pattern Clarity + Zero-Party Filter) -->
+  <main class="max-w-5xl mx-auto px-4 pt-8 pb-20">
+    <div class="mb-8">
+      <p class="mono text-xs text-emerald-400 uppercase tracking-widest mb-2">● Market Intelligence & Software Discounts</p>
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight mb-3">
+        Stop Paying Full Price for <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">AI & Cloud Infrastructure.</span>
+      </h1>
+      <p class="text-slate-400 text-base sm:text-lg max-w-2xl">
+        We track hidden startup credits, SaaS price drops, and limited-time API promos—ranked live by highest verified builder value.
+      </p>
+    </div>
+
+    <!-- Interactive Category Filter (Micro-Commitment) -->
+    <div id="category-filters" class="flex flex-wrap gap-2 mb-8">
+      <button data-cat="ALL" class="filter-btn active bg-emerald-500 text-slate-950 font-bold text-xs sm:text-sm px-4 py-2 rounded-full transition">All Live Drops</button>
+      <button data-cat="Agents & Automation" class="filter-btn bg-slate-800/80 hover:bg-slate-800 text-slate-300 font-medium text-xs sm:text-sm px-4 py-2 rounded-full border border-slate-700 transition">Agents & Automation</button>
+      <button data-cat="Cloud & Dev Infra" class="filter-btn bg-slate-800/80 hover:bg-slate-800 text-slate-300 font-medium text-xs sm:text-sm px-4 py-2 rounded-full border border-slate-700 transition">Cloud & Dev Infra</button>
+      <button data-cat="AI Voice & Video" class="filter-btn bg-slate-800/80 hover:bg-slate-800 text-slate-300 font-medium text-xs sm:text-sm px-4 py-2 rounded-full border border-slate-700 transition">AI Voice & Video</button>
+    </div>
+
+    <!-- Dynamic Deal Feed Container -->
+    <div id="deals-container" class="space-y-5">
+      <!-- Deals inject here from deals.json -->
+    </div>
+
+    <!-- Lead Capture (Zero-Party Data Engine) -->
+    <section id="newsletter" class="mt-14 bg-gradient-to-br from-slate-900 to-slate-950 border border-slate-800 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <span class="mono text-xs text-amber-400 uppercase font-bold">● Never Miss a Flash Credit Drop</span>
+        <h2 class="text-2xl font-bold text-white mt-1">Get Breaking SaaS Deals Before Codes Expire</h2>
+        <p class="text-slate-400 text-sm mt-1">2 emails a week. Zero fluff. Only verified discounts and free API credits.</p>
+      </div>
+      <form onsubmit="handleSubscribe(event)" class="w-full md:w-auto flex flex-col sm:flex-row gap-2">
+        <input type="email" required placeholder="you@company.com" class="bg-slate-950 border border-slate-700 text-white text-sm rounded-lg px-4 py-3 focus:outline-none focus:border-emerald-400 min-w-[240px]" />
+        <button type="submit" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm px-6 py-3 rounded-lg transition whitespace-nowrap">
+          Join Free Alert List
+        </button>
+      </form>
+    </section>
+
+    <!-- Compliance Disclosure -->
+    <footer class="mt-12 pt-6 border-t border-slate-800/80 text-xs text-slate-500 flex flex-col sm:flex-row justify-between gap-4">
+      <p><strong>Affiliate Disclosure:</strong> AI DealWire may earn a commission when you claim offers through our partner links at zero extra cost to you.</p>
+      <p class="mono">Updated: <span id="last-updated"></span></p>
+    </footer>
+  </main>
+
+  <script>
+    let allDeals = [];
+    let activeCategory = 'ALL';
+
+    document.getElementById('last-updated').textContent = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+
+    async function loadDeals() {
+      try {
+        const res = await fetch('./deals.json');
+        allDeals = await res.json();
+        // Sort automatically by Prescriptive EPC score descending
+        allDeals.sort((a, b) => b.epcScore - a.epcScore);
+        renderDeals();
+      } catch (e) {
+        console.error('Error loading deals.json:', e);
+      }
+    }
+
+    function formatCountdown(hours) {
+      const h = Math.floor(hours);
+      const m = Math.floor((hours - h) * 60);
+      return `${String(h).padStart(2, '0')}h ${String(m).padStart(2, '0')}m left`;
+    }
+
+    function trackClick(dealId, headline) {
+      const clicks = JSON.parse(localStorage.getItem('deal_clicks') || '{}');
+      clicks[dealId] = (clicks[dealId] || 0) + 1;
+      localStorage.setItem('deal_clicks', JSON.stringify(clicks));
+      console.log(`Tracked outbound click for ${dealId}:`, clicks[dealId]);
+    }
+
+    function renderDeals() {
+      const container = document.getElementById('deals-container');
+      const filtered = activeCategory === 'ALL' ? allDeals : allDeals.filter(d => d.category === activeCategory);
+
+      container.innerHTML = filtered.map((deal, index) => {
+        const isTopPick = index === 0;
+        const badgeColors = {
+          urgent: 'bg-rose-500/15 text-rose-400 border-rose-500/30',
+          hot: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
+          verified: 'bg-cyan-500/15 text-cyan-400 border-cyan-500/30'
+        };
+
+        return `
+          <article class="relative rounded-2xl bg-slate-900/90 border ${isTopPick ? 'border-emerald-500/60 top-epc-card' : 'border-slate-800 hover:border-slate-700'} p-5 sm:p-6 transition-all duration-200">
+            ${isTopPick ? `<div class="absolute -top-3 left-6 bg-emerald-500 text-slate-950 mono text-[11px] font-extrabold px-3 py-0.5 rounded-full uppercase tracking-wider">★ #1 Highest Value Deal Right Now</div>` : ''}
+            
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+              <div class="space-y-2.5 max-w-2xl">
+                <div class="flex flex-wrap items-center gap-2 text-xs">
+                  <span class="mono font-bold px-2.5 py-0.5 rounded border ${badgeColors[deal.badgeType] || badgeColors.verified}">${deal.badge}</span>
+                  <span class="text-slate-400 font-medium">${deal.category}</span>
+                  <span class="text-slate-600">•</span>
+                  <span class="mono text-amber-400">⏱ ${formatCountdown(deal.expiresInHours)}</span>
+                </div>
+
+                <h2 class="text-xl sm:text-2xl font-bold text-white leading-snug">${deal.headline}</h2>
+                <p class="text-slate-400 text-sm leading-relaxed">${deal.summary}</p>
+
+                <div class="pt-1 flex flex-wrap items-center gap-4 text-xs">
+                  <span class="bg-emerald-500/10 text-emerald-300 border border-emerald-500/20 font-semibold px-3 py-1 rounded-md">
+                    ✓ ${deal.valueHighlight}
+                  </span>
+                  <span class="text-slate-400">🔥 <strong>${deal.claimedToday}</strong> builders claimed today</span>
+                </div>
+              </div>
+
